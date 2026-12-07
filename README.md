@@ -1,0 +1,2 @@
+# NSE-NIFTY-500-Stock-Market-Risk-Monitoring-and-Anomaly-Detection-01-January-2026-30-October-2026
+This project analyses NSE NIFTY 500 stock-market data for the period 01 Jan to 30 Oct 2026. Python is used to load, inspect and validate the dataset, engineer analytical features, perform exploratory data analysis, evaluate stock and industry performance, calculate historical risk measures, and detect unusual price and trading-volume movements.
